@@ -1,0 +1,27 @@
+# Environment variables & API keys
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints & cache
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.local
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

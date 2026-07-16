@@ -1,0 +1,11 @@
+# Core LLM gateway and routing
+litellm>=1.80.0
+python-dotenv>=1.0.0
+
+# Integration with LangChain
+langchain-litellm>=0.1.0
+langchain-core>=0.1.0
+
+# Notebook execution support
+jupyter>=1.0.0
+ipykernel>=6.0.0
